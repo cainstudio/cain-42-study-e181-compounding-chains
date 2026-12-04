@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e181-compounding-chains-2026-11-24": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e181-compounding-chains-2026-11-24/",
+   "decision_id": "fd_fbdad6e5470f42f1856aa130",
+   "ip_flagged": 0,
+   "merkle_root": "b07d8984f330e45c4fdd7d03d6aeb4f91dc1a0bd940c6c32102b34ff55c33440",
+   "seal_label": "OMEGA-000000159",
+   "seal_number": 159,
+   "sealed_at": "2026-11-24T19:47:50Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e181_offline.py: exit 0 \u00b7 E181: 69/69 checks OK"
+  }
+ }
+}

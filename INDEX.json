@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e181-compounding-chains-2026-11-24",
+  "seal": "OMEGA-000000159",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T19:47:50Z",
+  "sealed_merkle_root": "b07d8984f330e45c4fdd7d03d6aeb4f91dc1a0bd940c6c32102b34ff55c33440",
+  "root_matches": true,
+  "study_verdict": "see the bundle report"
+ }
+]
